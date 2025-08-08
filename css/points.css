@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: url('../img/info.png') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  display: flex;
+  max-width: 1200px;
+  margin: 2rem auto;
+  background:  #e1ffe1;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ——— MENU BÊN TRÁI ——— */
+.menu {
+  width: 250px;
+  background-color:  #beffbe;
+  border-right: 1px solid #eee;
+  padding: 1.5rem 1rem;
+}
+.menu-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;    
+  justify-content: center;
+  text-align: center;     
+  padding: 0.5rem 0;
+}
+.menu img.avatar-preview {
+  width: 100px;
+  height: 100px;
+  object-fit:center;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+
+.menu p {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #555;
+}
+
+.menu a {
+  display: block;
+  padding: 0.6rem 0.8rem;
+  margin: 0.4rem 0;
+  text-decoration: none;
+  color: #555;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.menu a:hover {
+  background-color: #144d16;
+  font-weight:550;
+  color: #fff;
+}
+
+
+/* ——— MAIN CONTENT ——— */
+.main {
+  flex: 1;
+  padding: 2rem;
+}
+
+.content {
+  padding: 20px;
+}
+
+/* ——— POINTS ——— */
+.points-card {
+  background: linear-gradient(90deg, #e0ffe7 0%, #fffbe6 100%);
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(34, 197, 94, 0.08);
+  padding: 32px 36px;
+  margin-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.points-balance {
+  font-size: 38px;
+  font-weight: bold;
+  color: #1a7f37;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.points-label {
+  font-size: 18px;
+  color: #1976d2;
+  font-weight: 500;
+}
+
+.points-info {
+  font-size: 16px;
+  color: #555;
+  margin-top: 8px;
+  text-align: center;
+}
+
+/* ——— VOUCHER LIST ——— */
+.vouchers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  margin-top: 18px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.voucher-card {
+  background: linear-gradient(90deg, #fffbe6 0%, #e0ffe7 100%);
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(34, 197, 94, 0.07);
+  padding: 24px 20px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 180px;
+  transition: box-shadow 0.2s;
+}
+
+.voucher-card:hover {
+  box-shadow: 0 6px 24px rgba(34, 197, 94, 0.13);
+}
+
+.voucher-info h3 {
+  font-size: 20px;
+  color: #1976d2;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.voucher-info p {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.voucher-info small {
+  color: #888;
+  font-size: 13px;
+}
+
+.voucher-points {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.voucher-points span {
+  font-size: 17px;
+  color: #1a7f37;
+  font-weight: 600;
+}
+
+.btn-redeem {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-redeem:disabled {
+  background: #b0bec5;
+  cursor: not-allowed;
+}
+
+.btn-redeem:hover:not(:disabled) {
+  background: #145c2a;
+}

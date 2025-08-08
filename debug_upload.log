@@ -1,0 +1,54 @@
+
+2025-07-19 05:16:01 - New request
+POST: Array
+(
+    [id_food] => 3
+    [username] => Thanh Xuân
+    [star] => 5
+    [detail] => abcd
+)
+
+FILES: Array
+(
+    [images] => Array
+        (
+            [name] => Array
+                (
+                    [0] => 123.png
+                )
+
+            [full_path] => Array
+                (
+                    [0] => 123.png
+                )
+
+            [type] => Array
+                (
+                    [0] => image/png
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => C:\xampp\tmp\php1693.tmp
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 252355
+                )
+
+        )
+
+)
+
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundaryo7AVEbLwJQyuNUsv
+Validation check:
+id_food: '3' (empty: NO)
+username: 'Thanh Xuân' (empty: NO)
+star: '5' (empty: NO)
+detail: 'abcd' (empty: NO)
